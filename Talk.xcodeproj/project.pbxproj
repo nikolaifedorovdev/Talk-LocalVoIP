@@ -6,13 +6,31 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		98097D652FE96F7000822E36 /* Copus in Frameworks */ = {isa = PBXBuildFile; productRef = 98097D642FE96F7000822E36 /* Copus */; };
+		98097D672FE96F7000822E36 /* Opus in Frameworks */ = {isa = PBXBuildFile; productRef = 98097D662FE96F7000822E36 /* Opus */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		98097D3A2FE91B2200822E36 /* Talk.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Talk.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		98097D492FE94E2C00822E36 /* Exceptions for "Talk" folder in "Talk" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 98097D392FE91B2200822E36 /* Talk */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		98097D3C2FE91B2200822E36 /* Talk */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				98097D492FE94E2C00822E36 /* Exceptions for "Talk" folder in "Talk" target */,
+			);
 			path = Talk;
 			sourceTree = "<group>";
 		};
@@ -23,6 +41,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				98097D652FE96F7000822E36 /* Copus in Frameworks */,
+				98097D672FE96F7000822E36 /* Opus in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +85,8 @@
 			);
 			name = Talk;
 			packageProductDependencies = (
+				98097D642FE96F7000822E36 /* Copus */,
+				98097D662FE96F7000822E36 /* Opus */,
 			);
 			productName = Talk;
 			productReference = 98097D3A2FE91B2200822E36 /* Talk.app */;
@@ -94,6 +116,9 @@
 			);
 			mainGroup = 98097D312FE91B2200822E36;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				98097D632FE96F7000822E36 /* XCRemoteSwiftPackageReference "swift-opus" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 98097D3B2FE91B2200822E36 /* Products */;
 			projectDirPath = "";
@@ -251,8 +276,13 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DNL6HB9655;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Talk/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Нужна локальная сеть для поиска устройств и звонков";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Нужен доступ к микрофону для звонков";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -282,8 +312,13 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DNL6HB9655;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Talk/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Нужна локальная сеть для поиска устройств и звонков";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Нужен доступ к микрофону для звонков";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -328,6 +363,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		98097D632FE96F7000822E36 /* XCRemoteSwiftPackageReference "swift-opus" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/alta/swift-opus";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.0.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		98097D642FE96F7000822E36 /* Copus */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 98097D632FE96F7000822E36 /* XCRemoteSwiftPackageReference "swift-opus" */;
+			productName = Copus;
+		};
+		98097D662FE96F7000822E36 /* Opus */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 98097D632FE96F7000822E36 /* XCRemoteSwiftPackageReference "swift-opus" */;
+			productName = Opus;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 98097D322FE91B2200822E36 /* Project object */;
 }
